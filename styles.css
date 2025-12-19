@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    width: 120px;
+    padding: 15px 0;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.red {
+    background-color: red;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: green;
+}
+
+.random {
+    background-color: purple;
+}
